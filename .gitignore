@@ -5,3 +5,5 @@ __pycache__/
 # Fine-tuned model weights (~500 MB)
 analysis/models/
 analysis/data/finetune_sample_600.csv
+analysis/data/prepared.parquet
+analysis/data/with_emotions.parquet
